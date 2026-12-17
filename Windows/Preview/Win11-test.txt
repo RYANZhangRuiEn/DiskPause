@@ -1,0 +1,3 @@
+build=22000, ui=11, DPI=96
+tray=1
+PASS: native windows, tray path, dashboard and strip

@@ -1,0 +1,3 @@
+build=19045, ui=10, DPI=96
+tray=1
+PASS: native windows, tray path, dashboard and strip

@@ -1,0 +1,11 @@
+LLVM-MinGW 20261202, UCRT, Clang 23.1.7. On Windows, put the LLVM-MinGW bin folder on PATH and run build.cmd. Outputs are written to a sibling build directory.
+The release build uses the normal app entrypoint. UI_TEST is not defined.
+For policy/parser checks use: clang++ -std=c++17 tests.cpp -o tests.exe
+For the sample UI harness use the build command with -DUI_TEST and remove -mwindows. Run only in a scratch directory. It renders render.bmp with fixture values and exits without starting device polling.
+Source code is UTF-8. The app does not require an installed .NET runtime.
+Reference material
+https://learn.microsoft.com/en-us/windows/win32/fileio/working-with-nvme-devices
+https://learn.microsoft.com/en-us/windows/win32/api/winioctl/ni-winioctl-fsctl_lock_volume
+https://learn.microsoft.com/en-us/windows/win32/power/power-setting-guids
+https://learn.microsoft.com/en-us/windows/win32/termserv/wm-wtssession-change
+https://github.com/mstorsjo/llvm-mingw/releases/tag/20261202

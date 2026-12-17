@@ -1,0 +1,24 @@
+#pragma code_page(65001)
+1 ICON "logo.ico"
+1 24 "app.manifest"
+1 VERSIONINFO
+FILEVERSION 1,0,0,0
+PRODUCTVERSION 1,0,0,0
+FILEOS 0x40004
+FILETYPE 1
+BEGIN
+ BLOCK "StringFileInfo"
+ BEGIN
+ BLOCK "080404b0"
+ BEGIN
+  VALUE "FileDescription", "盘休 · Windows USB 硬盘监控"
+  VALUE "FileVersion", "1.0.0"
+  VALUE "ProductName", "DiskPause"
+  VALUE "ProductVersion", "1.0.0"
+ END
+ END
+ BLOCK "VarFileInfo"
+ BEGIN
+  VALUE "Translation",0x804,1200
+ END
+END
